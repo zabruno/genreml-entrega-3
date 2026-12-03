@@ -1,0 +1,13 @@
+docs/
+.env
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+/genreML_tracks_latest.csv
+/genreML_tracks_latest.csv.tmp
+/genreml_pipeline_entrega3.joblib
+/genreml_metadata_entrega3.json
+/genreml_mapas_familias.json
+/genreml_familias_cv.csv
+/genreml_familias_test.csv
+/genreml_catalogo_kmeans.csv
